@@ -7,7 +7,6 @@ using namespace std;
 
 int main()
 {
-    // Завдання 1
     /*
     float a, b, c, x;
     double f = 0;
@@ -25,9 +24,7 @@ int main()
         f = x / c;
     }
     cout << "F = " << f;
-    */
-    // Завдання 2
-    /*
+
     SetConsoleCP(1251);
     SetConsoleOutputCP(1251);
 
